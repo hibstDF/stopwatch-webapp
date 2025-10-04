@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <link href="style.css" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Libertinus+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Orbitron:wght@400..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    </head>
+
+    <body>
+
+        <h1 class = "heading">Digital Clock</h1>
+        <section class = "date-display">
+            <p><span class = "week-day"></span> ,<span class = "date-of-month"></span> <span class = "month"></span>, <span class = "year"></span></p>
+        </section>
+
+        <section>
+            <p class="time-display">
+                <span class="current-hr timer">00</span>
+                <span class="gap">:</span>
+                <span class="current-min timer">00</span>
+                <span class="gap">:</span>
+                <span class="current-sec timer">00</span>
+            </p>
+        </section>
+        <section>
+            <p class = "stop-watch">
+                <span class = "count-hr">00</span>
+                <span class = "gap">:</span>
+                <span class = "count-min">00</span>
+                <span class = "gap">:</span>
+                <span class = "count-sec">00</span>
+            </p>
+            <div class = "btn-container">
+                <button class = "starting-btn btns">Start</button>
+                <button class = "pause-btn btns">Pause</button>
+                <button class = "resume-btn btns">Resume</button>
+                <button class = "reset-btn btns">Reset</button>
+            </div>
+            
+        </section>
+
+        <h1></h1>
+        
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+        <script src = "index.js" charset="UTF-8"></script>
+    </body>
+
+
+</html>

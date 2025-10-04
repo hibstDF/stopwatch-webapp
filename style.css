@@ -1,0 +1,89 @@
+.heading{
+    display: flex;
+    flex:1;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 8vw;
+}
+.time-display{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    height: 35vh;
+    /* border: solid; */
+    margin: 0;
+    
+}
+.current-hr, .current-min, .current-sec, .count-hr,.count-min, .count-sec{
+    display: flex;
+    flex: 1;
+    justify-content: center;
+    align-items: center;
+
+    width:100%;
+    height: 100%;
+    font-family: "Libre Baskerville", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 8vw ;
+}
+.gap{
+    display: flex;
+    flex: 1;
+    justify-content: center;
+    align-items: center;
+
+    font-family: "Libre Baskerville", serif;
+    font-weight: 900;
+    font-style: normal;
+    font-size: 10vw;
+    width: 4rem;
+    text-align: center;
+}
+.date-display{
+
+    display: flex;
+    flex: 1;
+    justify-content: center;
+    align-items: center;
+
+    font-family: "Libertinus Serif", serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 5vw;
+    margin: 0;
+}
+.stop-watch{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    height: 35vh;
+    margin: 0;
+    margin-top: 5vw;
+    margin-bottom: 5vw;
+}
+.btn-container{
+  display: flex;
+  flex: repeat(4,1fr);
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+}
+.btns{
+  border-radius: 50% ;
+  width: 5rem;
+  height: 2rem;
+
+  font-family: "Libertinus Serif", serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: large;
+
+}
+
+body{
+  background: #9e9e9e;
+}
